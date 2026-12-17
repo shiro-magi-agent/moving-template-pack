@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shiro-magi-agent.github.io/moving-template-pack/sitemap.xml
